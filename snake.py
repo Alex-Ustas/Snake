@@ -54,7 +54,7 @@ def draw_food():
     canvas.create_rectangle(
         food[0], food[1],
         food[0] + CELL_SIZE, food[1] + CELL_SIZE,
-        fill="red"
+        fill="blue"
     )
 
 # Отрисовка змейки
